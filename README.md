@@ -200,7 +200,7 @@ Linked devices use the most capable source automatically (plugins usually have m
 
 ## MCPPost (Event Broadcasting)
 
-MCPPost broadcasts real-time sensor events to a custom HTTP endpoint, enabling your AI system (like Jarvis) to receive push notifications.
+MCPPost broadcasts real-time sensor events to a custom HTTP endpoint, enabling your AI system to receive push notifications.
 
 ### Configuration
 1. Open HomeMCPBridge
