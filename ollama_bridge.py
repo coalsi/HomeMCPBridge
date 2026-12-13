@@ -253,7 +253,7 @@ def main():
         command = " ".join(sys.argv[1:])
         print(f"You: {command}")
         response = process_command(command, mcp_client)
-        print(f"Jarvis: {response}")
+        print(f"Assistant: {response}")
         mcp_client.close()
         return
 
@@ -269,7 +269,7 @@ def main():
                 break
 
             response = process_command(user_input, mcp_client)
-            print(f"Jarvis: {response}\n")
+            print(f"Assistant: {response}\n")
 
     except KeyboardInterrupt:
         print("\nGoodbye!")

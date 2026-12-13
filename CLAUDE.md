@@ -4,7 +4,7 @@ Native macOS HomeKit integration for AI assistants via the Model Context Protoco
 
 ## Important Notes
 
-**This is an MCP-only interface.** HomeMCPBridge exposes HomeKit data and controls as MCP tools - it does NOT contain automation logic. The AI (Jarvis, Claude, etc.) handles all decision-making.
+**This is an MCP-only interface.** HomeMCPBridge exposes HomeKit data and controls as MCP tools - it does NOT contain automation logic. The AI (Claude, etc.) handles all decision-making.
 
 ## Architecture
 
@@ -34,7 +34,7 @@ Native macOS HomeKit integration for AI assistants via the Model Context Protoco
 
 ## MCPPost (Event Broadcasting)
 
-HomeMCPBridge includes an MCPPost feature that broadcasts real-time sensor events to a custom HTTP endpoint. This enables AI systems like Jarvis to receive push notifications when motion is detected, doors open/close, doorbells ring, etc.
+HomeMCPBridge includes an MCPPost feature that broadcasts real-time sensor events to a custom HTTP endpoint. This enables your AI system to receive push notifications when motion is detected, doors open/close, doorbells ring, etc.
 
 ### Configuration
 1. Open HomeMCPBridge app
@@ -70,7 +70,7 @@ HomeMCPBridge includes an MCPPost feature that broadcasts real-time sensor event
 }
 ```
 
-### Integration with Jarvis
+### Integration with your AI system
 When MCPPost is configured, your AI system receives real-time events and can:
 - Use MCP tools to capture camera snapshots when motion is detected
 - Turn on lights in response to occupancy

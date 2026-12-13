@@ -4075,7 +4075,7 @@ Cameras are automatically discovered via MQTT - no manual configuration needed p
         lastView = mcpPostHeader
 
         let mcpPostSteps = """
-MCPPost broadcasts real-time sensor events to your AI system (like Jarvis).
+MCPPost broadcasts real-time sensor events to your AI system.
 
 1. Set up an HTTP endpoint on your AI server that accepts POST requests
 2. Go to the MCPPost tab
